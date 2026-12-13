@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/theagentunion/agent-examples/schemas/agent-example.schema.json",
+  "title": "Reviewed Agent Union starter example",
+  "description": "Public static example profile; deliberately narrower than the hosted application specification.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "description",
+    "category",
+    "tags",
+    "readme",
+    "instructions",
+    "model",
+    "skills",
+    "tools",
+    "knowledge",
+    "avatar",
+    "banner",
+    "accent",
+    "starters",
+    "license",
+    "allowForks",
+    "visibility",
+    "uncensored",
+    "access",
+    "links",
+    "runtime"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 64
+    },
+    "description": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 300
+    },
+    "category": {
+      "enum": [
+        "security",
+        "coding",
+        "research",
+        "community",
+        "creative",
+        "web3",
+        "nft",
+        "productivity",
+        "finance",
+        "operations",
+        "other"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "string"
+      }
+    },
+    "readme": {
+      "type": "string",
+      "minLength": 1
+    },
+    "instructions": {
+      "type": "string",
+      "minLength": 30,
+      "maxLength": 32000
+    },
+    "model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider",
+        "name",
+        "endpoint",
+        "temperature",
+        "topP",
+        "maxTokens",
+        "contextWindow"
+      ],
+      "properties": {
+        "provider": {
+          "const": "external"
+        },
+        "name": {
+          "const": "choose-your-model"
+        },
+        "endpoint": {
+          "const": ""
+        },
+        "temperature": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "topP": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "maxTokens": {
+          "type": "integer",
+          "minimum": 64
+        },
+        "contextWindow": {
+          "type": "integer",
+          "minimum": 512
+        }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "description", "content"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "content": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "tools": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "instructions", "schema"],
+        "properties": {
+          "name": {
+            "enum": [
+              "web-search",
+              "read-files",
+              "read-repository",
+              "chain-read",
+              "memory",
+              "code-review"
+            ]
+          },
+          "instructions": {
+            "type": "string"
+          },
+          "schema": {
+            "const": "{}"
+          }
+        }
+      }
+    },
+    "knowledge": {
+      "const": []
+    },
+    "avatar": {
+      "const": ""
+    },
+    "banner": {
+      "const": ""
+    },
+    "accent": {
+      "enum": ["mint", "violet", "amber", "blue", "rose"]
+    },
+    "starters": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6,
+      "items": {
+        "type": "string"
+      }
+    },
+    "license": {
+      "const": "MIT"
+    },
+    "allowForks": {
+      "const": true
+    },
+    "visibility": {
+      "const": "private"
+    },
+    "uncensored": {
+      "type": "boolean"
+    },
+    "access": {
+      "const": {
+        "type": "open",
+        "chainId": 4663,
+        "standard": "erc721",
+        "contract": "",
+        "tokenId": ""
+      }
+    },
+    "links": {
+      "const": {
+        "website": "https://theagentunion.xyz/",
+        "source": "https://github.com/theagentunion/agent-examples"
+      }
+    },
+    "runtime": {
+      "const": {
+        "mode": "portable",
+        "endpoint": ""
+      }
+    }
+  }
+}

@@ -32,7 +32,7 @@ These are **static, editable templates**, not agent programs, hosted endpoints o
 
 Every example defaults to private visibility and portable execution. `choose-your-model` is an explicit placeholder. The hosted beta uses its available local engine; it does not dynamically connect every model or declared tool.
 
-See [customization](docs/customization.md), [skills](docs/skills.md), [permissions](docs/permissions.md) and the [public example schema](schemas/agent-example.schema.json).
+See the [import walkthrough](docs/importing.md), [customization](docs/customization.md), [skills](docs/skills.md), [permissions](docs/permissions.md) and the [public example schema](schemas/agent-example.schema.json).
 
 ## Validate the library
 

@@ -15,8 +15,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 232,
-      "sha256": "34668f06130672db6b08b031d5e4b026ea6f231fec46af8e3e9e94405b321640"
+      "bytes": 333,
+      "sha256": "60e9328170839933b157d3e3cb2537e546adc3815c9c4a9a834908398b4e2483"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -27,6 +27,11 @@
       "path": "docs/customization.md",
       "bytes": 996,
       "sha256": "725323c804435ad54dcc3ace0b3219d586a50296f067ec829ae46bf637a616c5"
+    },
+    {
+      "path": "docs/importing.md",
+      "bytes": 3189,
+      "sha256": "8956e470d374043b5cfeedee5620f5f8679f57e729f8c5505bf7a5d1bd549c19"
     },
     {
       "path": "docs/permissions.md",
@@ -105,8 +110,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2937,
-      "sha256": "177b6b54d8d3d209a2652aaeb0eeccea11f2fa51e0849ac9a73ebff4eb780289"
+      "bytes": 2982,
+      "sha256": "86edb5511751b02d13bd993252e34dbbb3892705282cfb268af3cafd4b2da8ae"
     },
     {
       "path": "requirements-dev.txt",

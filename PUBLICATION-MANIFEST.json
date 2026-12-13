@@ -15,8 +15,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 333,
-      "sha256": "60e9328170839933b157d3e3cb2537e546adc3815c9c4a9a834908398b4e2483"
+      "bytes": 506,
+      "sha256": "ec7013269a9716a64d6106c4757ac0081ece3b11414a286cdf952d8a2dd4d0d6"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -74,6 +74,11 @@
       "sha256": "3cc82c9964ce82426ad3018ee376404d084bdff89eacb59f8c4b28ec3e88567c"
     },
     {
+      "path": "examples/patchpilot.json",
+      "bytes": 3984,
+      "sha256": "19eaece6eec77b3c6f987b1982a7823df022d1f78d82dd34ca67f9a2ee31d30d"
+    },
+    {
       "path": "examples/patchwork.json",
       "bytes": 3162,
       "sha256": "b579c54ef5eef7fe3a2cabe716cad2ed154e503c8f5f4e191970e6199a058ca7"
@@ -94,6 +99,16 @@
       "sha256": "934849667459e02edc3fa077be69a26a2c4487d5ff4f6fed9111b7e3e313e340"
     },
     {
+      "path": "examples/researchraven.json",
+      "bytes": 4047,
+      "sha256": "552e35b8d916df9a4e05f5771e475bfed5cabc8a57090a498114ec4cbee27251"
+    },
+    {
+      "path": "examples/securitychad.json",
+      "bytes": 4866,
+      "sha256": "176f7be5cca1f6669c576250308f41cfceae1a2f14fcd59ef38bc6038de380fb"
+    },
+    {
       "path": "examples/sentinel.json",
       "bytes": 3419,
       "sha256": "6b8e7e9989046af2e15e31929ed6acf5d9443791a17ea4dc8dfa4bc24e160f6a"
@@ -110,8 +125,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2982,
-      "sha256": "86edb5511751b02d13bd993252e34dbbb3892705282cfb268af3cafd4b2da8ae"
+      "bytes": 4360,
+      "sha256": "781ef7d278edc9b29e3138289ddbcd549e65b6b7ea8c91bb301692732877df44"
     },
     {
       "path": "requirements-dev.txt",

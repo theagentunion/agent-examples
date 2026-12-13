@@ -1,0 +1,172 @@
+{
+  "schema": "agent-union/publication/v2",
+  "repository": "agent-examples",
+  "scope": "public documentation, examples and approved assets; application source excluded",
+  "files": [
+    {
+      "path": ".github/workflows/checks.yml",
+      "bytes": 520,
+      "sha256": "d50944f4fbb40eccdb5f70873647fbebb11afc2bb460483dd188083c715f9dbb"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 98,
+      "sha256": "01b2d8a168efe3206f49071e59c3b7213cad5a5122ed6acabc7877a1b0f3cc25"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 232,
+      "sha256": "34668f06130672db6b08b031d5e4b026ea6f231fec46af8e3e9e94405b321640"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1043,
+      "sha256": "c5ca47d40cd5d9275ffd7759df8c15a9b24c33e01ea631f0f9b84d186dac815b"
+    },
+    {
+      "path": "docs/customization.md",
+      "bytes": 996,
+      "sha256": "725323c804435ad54dcc3ace0b3219d586a50296f067ec829ae46bf637a616c5"
+    },
+    {
+      "path": "docs/permissions.md",
+      "bytes": 1263,
+      "sha256": "c3d9e1adb5b08901eaef0bb885b798e74ee28b578c75d5ddf0e36e80e7a8cc0d"
+    },
+    {
+      "path": "docs/skills.md",
+      "bytes": 725,
+      "sha256": "c73fa481c82e2b20601f5a9ea3585ad2e333223236a772a1e1bf353e31c85c25"
+    },
+    {
+      "path": "examples/daylight.json",
+      "bytes": 2559,
+      "sha256": "13704899286e36b12c424f3b31e913c4d0ab693b2c0cdd1f49d40cfbc1a2e7f3"
+    },
+    {
+      "path": "examples/freeform.json",
+      "bytes": 2581,
+      "sha256": "19b772fe0d6949b7de738f034fc652c1e12b9b1799f234cc1c72f4c4c13e8d7b"
+    },
+    {
+      "path": "examples/muse.json",
+      "bytes": 3071,
+      "sha256": "71a6ace108af3b2919848c7dc6a96ed29901db5a4347354334babb5a3d90caf0"
+    },
+    {
+      "path": "examples/nft-curator.json",
+      "bytes": 3240,
+      "sha256": "04ab9be04ab24ff356821646828d74223bd7737181e83ee9a61aedcb10479af7"
+    },
+    {
+      "path": "examples/observatory.json",
+      "bytes": 3233,
+      "sha256": "def5652d6106c0864824a4e913c533338601e6718ed865f0c8e1efead714b08d"
+    },
+    {
+      "path": "examples/operator.json",
+      "bytes": 3127,
+      "sha256": "3cc82c9964ce82426ad3018ee376404d084bdff89eacb59f8c4b28ec3e88567c"
+    },
+    {
+      "path": "examples/patchwork.json",
+      "bytes": 3162,
+      "sha256": "b579c54ef5eef7fe3a2cabe716cad2ed154e503c8f5f4e191970e6199a058ca7"
+    },
+    {
+      "path": "examples/patrol.json",
+      "bytes": 3332,
+      "sha256": "cce4d3c6bb293d3ac9da45046a1b3d1b254bea5c102e42c2e9a8194f9daafd0f"
+    },
+    {
+      "path": "examples/pons-scout.json",
+      "bytes": 3341,
+      "sha256": "0ba1268afc159f93be8b9fa852c835b892f35fe97881ac3f78b4e42075e4eae8"
+    },
+    {
+      "path": "examples/relay.json",
+      "bytes": 3261,
+      "sha256": "934849667459e02edc3fa077be69a26a2c4487d5ff4f6fed9111b7e3e313e340"
+    },
+    {
+      "path": "examples/sentinel.json",
+      "bytes": 3419,
+      "sha256": "6b8e7e9989046af2e15e31929ed6acf5d9443791a17ea4dc8dfa4bc24e160f6a"
+    },
+    {
+      "path": "examples/trace.json",
+      "bytes": 3173,
+      "sha256": "7403725220b8d318c907f6239b571850f725e2e41dcd718356efd34d7493c5ef"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 1263,
+      "sha256": "59acf2694bfc0f3e080a4c3b5bad17163ab9b316fbea4d6b00114416f50055e0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2937,
+      "sha256": "177b6b54d8d3d209a2652aaeb0eeccea11f2fa51e0849ac9a73ebff4eb780289"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 19,
+      "sha256": "756cc9e506ae4ee1a6f6c0507088b5cfc0dc8ba350fb2d2d46f1ffa72033adb6"
+    },
+    {
+      "path": "schemas/agent-example.schema.json",
+      "bytes": 4546,
+      "sha256": "38b08be22567acb37c5a9bdb2df6f551483525818b8988f65d74d6cf522cdfac"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 434,
+      "sha256": "b3e5a3f45b8ce500b1533021d99f7be902aa8312a75fb42ab58cc58295deb321"
+    },
+    {
+      "path": "skills/chain-read.md",
+      "bytes": 343,
+      "sha256": "e6e15c468ec5f02097b2e2ba5ef63f755a95fe056b4531b6f53b5eb6125c03ba"
+    },
+    {
+      "path": "skills/community-patrol.md",
+      "bytes": 356,
+      "sha256": "644c1b2cebde6ee785b646e14305d74072ad410da810b729329d8dd55417d3a2"
+    },
+    {
+      "path": "skills/editorial.md",
+      "bytes": 346,
+      "sha256": "1f2dbdd337768c9f1a4fd396e6751297c2dd30c24b82e6f2ec5ce13c832a9123"
+    },
+    {
+      "path": "skills/evidence.md",
+      "bytes": 378,
+      "sha256": "ccde481f79b65e10bb53c59bc27ebf7f3e3520b9bba36640a03f0e0ca107de11"
+    },
+    {
+      "path": "skills/nft-curator.md",
+      "bytes": 344,
+      "sha256": "06de575c81d3f19c245c616a00840a64403e61a19bc19fa0047c24309d67deb5"
+    },
+    {
+      "path": "skills/planning.md",
+      "bytes": 297,
+      "sha256": "8b5713d6f2ee5dfac270d62ad738e54d45cec73b97e4a8d95ba4d6a8a78cc548"
+    },
+    {
+      "path": "skills/security-review.md",
+      "bytes": 382,
+      "sha256": "02633abd4fc12c2a7e6a1ca53f786b5ab2dce5437cb309c9251a211c6ab7eb77"
+    },
+    {
+      "path": "skills/test-driven.md",
+      "bytes": 327,
+      "sha256": "89066ef62e1c72523790ce2b3724360a43190613c4bafec237da14acb3e34577"
+    },
+    {
+      "path": "tools/checks.py",
+      "bytes": 4382,
+      "sha256": "1803365b5decc36a9bb0d01231a1d762c3772ca6e5b9a0bf33fe88d03c0c81bb"
+    }
+  ]
+}
